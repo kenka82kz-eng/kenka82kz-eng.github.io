@@ -787,6 +787,22 @@
 </div>
 
 <!-- ЖОБАЛАР / PROJELER -->
+<style>
+.mk-device-frame{max-width:1060px;margin:0 auto;padding:0 24px;}
+.mk-device-screen{background:linear-gradient(180deg,#2b2c30,#19191c);border-radius:20px 20px 9px 9px;padding:16px 16px 11px;box-shadow:0 36px 70px -18px rgba(10,20,40,0.38),0 12px 26px rgba(10,20,40,0.16);position:relative;}
+.mk-device-cam{width:9px;height:9px;border-radius:50%;background:#050506;box-shadow:inset 0 0 0 1px #3a3a3f;margin:0 auto 11px;position:relative;}
+.mk-device-cam::after{content:'';position:absolute;top:2px;left:2px;width:3px;height:3px;border-radius:50%;background:#1a3a5c;}
+.mk-device-content{background:#fff;border-radius:9px;overflow:hidden;padding:6px 0 2px;}
+.mk-device-base{height:17px;background:linear-gradient(180deg,#e4e5e8,#c7c9cd);border-radius:0 0 15px 15px;position:relative;box-shadow:0 8px 16px rgba(10,20,40,0.2);}
+.mk-device-base::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:rgba(0,0,0,0.14);}
+.mk-device-notch{position:absolute;top:0;left:50%;transform:translateX(-50%);width:94px;height:8px;background:#c7c9cd;border-radius:0 0 9px 9px;}
+@media (max-width:860px){
+  .mk-device-frame{padding:0;}
+  .mk-device-screen{background:none;padding:0;border-radius:0;box-shadow:none;}
+  .mk-device-cam,.mk-device-base{display:none;}
+  .mk-device-content{background:none;padding:0;border-radius:0;}
+}
+</style>
 <section id="projeler" style="background:#fff;padding-bottom:44px;overflow:hidden;">
   <!-- Section heading -->
   <div style="max-width:1160px;margin:0 auto;padding:36px 24px 20px;text-align:center;">
@@ -801,8 +817,22 @@
     </div>
   </div>
 
+  <div class="mk-device-frame">
+  <div class="mk-device-screen">
+    <div class="mk-device-cam"></div>
+    <div class="mk-device-content">
   <div class="max-w-5xl mx-auto px-6">
     <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-5">
+
+      <!-- Semey Meat Company -->
+      <div class="mk-card p-5 flex flex-col items-center text-center reveal hover:-translate-y-1 transition-all">
+        <div style="height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;">
+          <img src="imeges/logo/semey_meat.png" alt="Semey Meat Company" style="max-height:64px;max-width:110px;object-fit:contain;" loading="lazy"/>
+        </div>
+        <div class="font-bold text-gray-900 text-sm mb-1">Semey Meat Company</div>
+        <div class="text-xs text-gray-400 mb-4 leading-snug" data-i18n="pro.semey">Қазақстан · Ет өнімдері</div>
+        <a href="#eurasia-agro-semey" onclick="mkFlash('eurasia-agro-semey')" class="mt-auto inline-flex items-center gap-1 text-xs font-semibold text-blue-600 border border-blue-200 px-4 py-2 rounded-lg hover:bg-blue-50 transition-all" data-i18n="pro.btn">толығырақ →</a>
+      </div>
 
       <!-- ŞOK Market -->
       <div class="mk-card p-5 flex flex-col items-center text-center reveal hover:-translate-y-1 transition-all">
@@ -1026,6 +1056,10 @@
 
     </div>
   </div>
+    </div>
+  </div>
+  <div class="mk-device-base"><div class="mk-device-notch"></div></div>
+  </div>
 </section>
 
 <!-- CTA STRIP 3 -->
@@ -1224,7 +1258,7 @@
       <!-- EA · EURASIA AGRO SEMEY -->
       <div class="tl-item flex gap-8 mb-10 reveal">
         <div class="w-14 h-14 rounded-2xl flex-shrink-0 relative z-10 overflow-hidden" style="background:#f0fdf4;border:2px solid #16a34a;box-shadow:0 4px 14px rgba(22,163,74,0.3);padding:3px;display:flex;align-items:center;justify-content:center;font-size:22px;">🌾</div>
-        <div class="mk-card flex-1 p-6 hover:translate-x-1 transition-all">
+        <div id="eurasia-agro-semey" class="mk-card mk-card-target flex-1 p-6 hover:translate-x-1 transition-all">
           <div class="flex items-start justify-between gap-3 flex-wrap mb-1">
             <div>
               <span class="font-manrope font-black text-gray-900 text-lg">EURASIA AGRO SEMEY</span>
@@ -2188,7 +2222,7 @@ const T = {
     'con.cta.b1':'📞 Қазір хабарласу','con.cta.b2':'✉️ E-пошта',
     'pro.eyebrow':'Серіктес компаниялар','pro.title':'Жобалар','pro.sub':'Түркиядан Орта Азияға дейін — бірлесіп жұмыс жасаған компаниялар','pro.btn':'толығырақ →',
     'pro.sok':'Türkiye · WMS жобасы','pro.astoras':'Türkiye · Серіктес','pro.ecober':'Орта Азия · HoReCa','pro.migros':'Türkiye · Retail','pro.migros_s':'Türkiye · Физикалық дүкен','pro.migros_d':'Türkiye · Тарату орталығы','pro.macro':'Türkiye · Премиум маркет','pro.obase':'Türkiye · Retail DB','pro.encore':'Türkiye · Касса жүйесі','pro.ashk':'Қазақстан · Серіктес','pro.nurbank':'Қазақстан · Банк','pro.evim':'Қазақстан · Жылжымайтын мүлік','pro.regardal':'Қазақстан · Қонақ үй','pro.ramo':'Қазақстан · E-Commerce','pro.ramf':'Қазақстан · Ramstore','pro.aycom':'Қазақстан · IT шешімдері','pro.jaqyn':'Қазақстан · Дүкен желісі','pro.alatau':'Қазақстан · Оптомаркет','pro.ncr':'Қазақстан · POS Жүйесі','pro.asu':'Қазақстан · Ауыр техника',
-    'pro.migros_an':'Türkiye · MIGROS · Anadolu Holding','pro.ag':'Türkiye · Холдинг','pro.akinsoft':'Türkiye · ERP &amp; Бағдарлама','pro.koc':'Türkiye · Холдинг','pro.hitachi':'Жаһандық · Технология &amp; Инновация',
+    'pro.migros_an':'Türkiye · MIGROS · Anadolu Holding','pro.ag':'Türkiye · Холдинг','pro.akinsoft':'Türkiye · ERP &amp; Бағдарлама','pro.koc':'Türkiye · Холдинг','pro.hitachi':'Жаһандық · Технология &amp; Инновация','pro.semey':'Қазақстан · Ет өнімдері',
     'edu.eyebrow':'Білім және Сертификаттар','edu.h2':'Академиялық жол','edu.sub':'4 елде, 5 оқу орнында — 30 жылдық үздіксіз өзін-өзі дамыту',
     'edu.1.level':'Магистратура / 2-ші жоғары','edu.1.dept':'Компьютер инженерингі &amp; Бизнес басқару','edu.1.desc':'Ақпараттық жүйелер мен бизнес стратегиясын біріктіретін кешенді бағдарлама',
     'edu.2.level':'ISO Сапа сертификаты','edu.2.desc':'ISO 9001 Сапаны басқару жүйесі — халықаралық операциялық стандарт',
@@ -2260,7 +2294,7 @@ const T = {
     'con.cta.b1':'📞 Позвонить сейчас','con.cta.b2':'✉️ E-mail',
     'pro.eyebrow':'Компании-партнёры','pro.title':'Проекты','pro.sub':'От Турции до Центральной Азии — компании, с которыми мы работали вместе','pro.btn':'подробнее →',
     'pro.sok':'Турция · Проект WMS','pro.astoras':'Турция · Партнёр','pro.ecober':'Центральная Азия · HoReCa','pro.migros':'Турция · Retail','pro.migros_s':'Турция · Физический магазин','pro.migros_d':'Турция · Центр дистрибуции','pro.macro':'Турция · Премиум маркет','pro.obase':'Турция · Retail DB','pro.encore':'Турция · Кассовая система','pro.ashk':'Казахстан · Партнёр','pro.nurbank':'Казахстан · Банк','pro.evim':'Казахстан · Недвижимость','pro.regardal':'Казахстан · Отель','pro.ramo':'Казахстан · E-Commerce','pro.ramf':'Казахстан · Ramstore','pro.aycom':'Казахстан · IT-решения','pro.jaqyn':'Казахстан · Сеть магазинов','pro.alatau':'Казахстан · Оптомаркет','pro.ncr':'Казахстан · POS-система','pro.asu':'Казахстан · Спецтехника',
-    'pro.migros_an':'Турция · MIGROS · Anadolu Holding','pro.ag':'Турция · Холдинг','pro.akinsoft':'Турция · ERP &amp; ПО','pro.koc':'Турция · Холдинг','pro.hitachi':'Глобально · Технологии &amp; Инновации',
+    'pro.migros_an':'Турция · MIGROS · Anadolu Holding','pro.ag':'Турция · Холдинг','pro.akinsoft':'Турция · ERP &amp; ПО','pro.koc':'Турция · Холдинг','pro.hitachi':'Глобально · Технологии &amp; Инновации','pro.semey':'Казахстан · Мясная продукция',
     'edu.eyebrow':'Образование и Сертификаты','edu.h2':'Академический путь','edu.sub':'4 страны, 5 учебных заведений — 30 лет непрерывного развития',
     'edu.1.level':'Магистратура / 2-е высшее','edu.1.dept':'Компьютерная инженерия &amp; Бизнес-менеджмент','edu.1.desc':'Комплексная программа, объединяющая IT-системы и бизнес-стратегию',
     'edu.2.level':'ISO Сертификат качества','edu.2.desc':'ISO 9001 Сертификат системы менеджмента качества — международный операционный стандарт',
@@ -2332,7 +2366,7 @@ const T = {
     'con.cta.b1':'📞 Call Now','con.cta.b2':'✉️ E-mail',
     'pro.eyebrow':'Partner Companies','pro.title':'Projects','pro.sub':'From Turkey to Central Asia — companies we have worked with','pro.btn':'learn more →',
     'pro.sok':'Turkey · WMS project','pro.astoras':'Turkey · Partner','pro.ecober':'Central Asia · HoReCa','pro.migros':'Turkey · Retail','pro.migros_s':'Turkey · Physical Store','pro.migros_d':'Turkey · Distribution Center','pro.macro':'Turkey · Premium Market','pro.obase':'Turkey · Retail DB','pro.encore':'Turkey · POS System','pro.ashk':'Kazakhstan · Partner','pro.nurbank':'Kazakhstan · Bank','pro.evim':'Kazakhstan · Real Estate','pro.regardal':'Kazakhstan · Hotel','pro.ramo':'Kazakhstan · E-Commerce','pro.ramf':'Kazakhstan · Ramstore','pro.aycom':'Kazakhstan · IT Solutions','pro.jaqyn':'Kazakhstan · Retail Chain','pro.alatau':'Kazakhstan · Wholesale Market','pro.ncr':'Kazakhstan · POS System','pro.asu':'Kazakhstan · Heavy Equipment',
-    'pro.migros_an':'Turkey · MIGROS · Anadolu Holding','pro.ag':'Turkey · Holding','pro.akinsoft':'Turkey · ERP &amp; Software','pro.koc':'Turkey · Holding','pro.hitachi':'Global · Technology &amp; Innovation',
+    'pro.migros_an':'Turkey · MIGROS · Anadolu Holding','pro.ag':'Turkey · Holding','pro.akinsoft':'Turkey · ERP &amp; Software','pro.koc':'Turkey · Holding','pro.hitachi':'Global · Technology &amp; Innovation','pro.semey':'Kazakhstan · Meat Products',
     'edu.eyebrow':'Education &amp; Certificates','edu.h2':'Academic Journey','edu.sub':'4 countries, 5 institutions — 30 years of continuous learning',
     'edu.1.level':'Master\'s / Second Degree','edu.1.dept':'Computer Engineering &amp; Business Administration','edu.1.desc':'Integrated program combining IT systems with business strategy and management',
     'edu.2.level':'ISO Quality Certificate','edu.2.desc':'ISO 9001 Quality Management System Certificate — international operational standard',
@@ -2404,7 +2438,7 @@ const T = {
     'con.cta.b1':'📞 Hemen Ara','con.cta.b2':'✉️ E-posta',
     'pro.eyebrow':'İş Ortağı Şirketler','pro.title':'Projeler','pro.sub':'Türkiye\'den Orta Asya\'ya — birlikte çalıştığım şirketler','pro.btn':'detaylar →',
     'pro.sok':'Türkiye · WMS projesi','pro.astoras':'Türkiye · İş Ortağı','pro.ecober':'Orta Asya · HoReCa','pro.migros':'Türkiye · Retail','pro.migros_s':'Türkiye · Fiziksel Mağaza','pro.migros_d':'Türkiye · Dağıtım Merkezi','pro.macro':'Türkiye · Premium Market','pro.obase':'Türkiye · Retail DB','pro.encore':'Türkiye · Yazar Kassa','pro.ashk':'Kazakistan · İş Ortağı','pro.nurbank':'Kazakistan · Banka','pro.evim':'Kazakistan · Gayrimenkul','pro.regardal':'Kazakistan · Otel','pro.ramo':'Kazakistan · E-Ticaret','pro.ramf':'Kazakistan · Ramstore','pro.aycom':'Kazakistan · BT Çözümleri','pro.jaqyn':'Kazakistan · Mağaza Zinciri','pro.alatau':'Kazakistan · Toptan Market','pro.ncr':'Kazakistan · POS Sistemi','pro.asu':'Kazakistan · Ağır Ekipman',
-    'pro.migros_an':'Türkiye · MIGROS · Anadolu Holding','pro.ag':'Türkiye · Holding','pro.akinsoft':'Türkiye · ERP &amp; Yazılım','pro.koc':'Türkiye · Holding','pro.hitachi':'Global · Teknoloji &amp; İnovasyon',
+    'pro.migros_an':'Türkiye · MIGROS · Anadolu Holding','pro.ag':'Türkiye · Holding','pro.akinsoft':'Türkiye · ERP &amp; Yazılım','pro.koc':'Türkiye · Holding','pro.hitachi':'Global · Teknoloji &amp; İnovasyon','pro.semey':'Kazakistan · Et Ürünleri',
     'edu.eyebrow':'Eğitim ve Sertifikalar','edu.h2':'Akademik Yolculuk','edu.sub':'4 ülke, 5 kurum — 30 yıllık kesintisiz gelişim',
     'edu.1.level':'Yüksek Lisans / İkinci Lisans','edu.1.dept':'Bilgisayar Mühendisliği &amp; İşletme Yönetimi','edu.1.desc':'BT sistemlerini ve iş stratejisini birleştiren kapsamlı program',
     'edu.2.level':'ISO Kalite Sertifikası','edu.2.desc':'ISO 9001 Kalite Yönetim Sistemi Sertifikası — uluslararası operasyonel standart',
@@ -2476,7 +2510,7 @@ const T = {
     'con.cta.b1':'📞 立即致电','con.cta.b2':'✉️ 发邮件',
     'pro.eyebrow':'合作公司','pro.title':'项目','pro.sub':'从土耳其到中亚——共同合作的公司','pro.btn':'详情 →',
     'pro.sok':'土耳其 · WMS项目','pro.astoras':'土耳其 · 合作伙伴','pro.ecober':'中亚 · HoReCa','pro.migros':'土耳其 · 零售','pro.migros_s':'土耳其 · 实体门店','pro.migros_d':'土耳其 · 配送中心','pro.macro':'土耳其 · 高端超市','pro.obase':'土耳其 · 零售数据库','pro.encore':'土耳其 · 收银系统','pro.ashk':'哈萨克斯坦 · 合作伙伴','pro.nurbank':'哈萨克斯坦 · 银行','pro.evim':'哈萨克斯坦 · 房地产','pro.regardal':'哈萨克斯坦 · 酒店','pro.ramo':'哈萨克斯坦 · 电子商务','pro.ramf':'哈萨克斯坦 · Ramstore','pro.aycom':'哈萨克斯坦 · IT解决方案','pro.jaqyn':'哈萨克斯坦 · 零售连锁','pro.alatau':'哈萨克斯坦 · 批发市场','pro.ncr':'哈萨克斯坦 · POS系统','pro.asu':'哈萨克斯坦 · 重型机械',
-    'pro.migros_an':'土耳其 · MIGROS · 安纳杜鲁控股','pro.ag':'土耳其 · 控股集团','pro.akinsoft':'土耳其 · ERP与软件','pro.koc':'土耳其 · 控股集团','pro.hitachi':'全球 · 技术与创新',
+    'pro.migros_an':'土耳其 · MIGROS · 安纳杜鲁控股','pro.ag':'土耳其 · 控股集团','pro.akinsoft':'土耳其 · ERP与软件','pro.koc':'土耳其 · 控股集团','pro.hitachi':'全球 · 技术与创新','pro.semey':'哈萨克斯坦 · 肉类产品',
     'edu.eyebrow':'教育与认证','edu.h2':'学术历程','edu.sub':'4个国家，5所院校 — 30年持续学习',
     'edu.1.level':'硕士/第二学位','edu.1.dept':'计算机工程 &amp; 工商管理','edu.1.desc':'融合IT系统与商业战略的综合性项目',
     'edu.2.level':'ISO质量认证','edu.2.desc':'ISO 9001质量管理体系认证 — 国际运营标准',
@@ -2548,7 +2582,7 @@ const T = {
     'con.cta.b1':'📞 Одоо залгах','con.cta.b2':'✉️ И-мэйл',
     'pro.eyebrow':'Түнш компаниуд','pro.title':'Төслүүд','pro.sub':'Туркиас Төв Азид хүртэл — хамтран ажилласан компаниуд','pro.btn':'дэлгэрэнгүй →',
     'pro.sok':'Турк · WMS төсөл','pro.astoras':'Турк · Түнш','pro.ecober':'Төв Азия · HoReCa','pro.migros':'Турк · Жижиглэнгийн худалдаа','pro.migros_s':'Турк · Биет дэлгүүр','pro.migros_d':'Турк · Түгээлтийн төв','pro.macro':'Турк · Тансаг зах зээл','pro.obase':'Турк · Retail DB','pro.encore':'Турк · Кассын систем','pro.ashk':'Казахстан · Түнш','pro.nurbank':'Казахстан · Банк','pro.evim':'Казахстан · Үл хөдлөх хөрөнгө','pro.regardal':'Казахстан · Зочид буудал','pro.ramo':'Казахстан · E-Commerce','pro.ramf':'Казахстан · Ramstore','pro.aycom':'Казахстан · IT шийдэл','pro.jaqyn':'Казахстан · Дэлгүүрийн сүлжээ','pro.alatau':'Казахстан · Бөөний бараа','pro.ncr':'Казахстан · POS систем','pro.asu':'Казахстан · Хүнд техник',
-    'pro.migros_an':'Турк · MIGROS · Anadolu Holding','pro.ag':'Турк · Холдинг','pro.akinsoft':'Турк · ERP &amp; Програм','pro.koc':'Турк · Холдинг','pro.hitachi':'Дэлхийн · Технологи &amp; Инноваци',
+    'pro.migros_an':'Турк · MIGROS · Anadolu Holding','pro.ag':'Турк · Холдинг','pro.akinsoft':'Турк · ERP &amp; Програм','pro.koc':'Турк · Холдинг','pro.hitachi':'Дэлхийн · Технологи &amp; Инноваци','pro.semey':'Казахстан · Махны бүтээгдэхүүн',
     'edu.eyebrow':'Боловсрол ба Гэрчилгээ','edu.h2':'Эрдмийн Зам','edu.sub':'4 улс, 5 сургуульд — 30 жилийн тасралтгүй хөгжил',
     'edu.1.level':'Магистр / Хоёр дахь дипломын мэргэжил','edu.1.dept':'Компьютерийн инженерчлэл &amp; Бизнесийн удирдлага','edu.1.desc':'МТ систем болон бизнесийн стратегийг хослуулсан цогц хөтөлбөр',
     'edu.2.level':'ISO Чанарын гэрчилгээ','edu.2.desc':'ISO 9001 Чанарын менежментийн системийн гэрчилгээ — олон улсын стандарт',
