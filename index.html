@@ -802,6 +802,19 @@
   .mk-device-cam,.mk-device-base{display:none;}
   .mk-device-content{background:none;padding:0;border-radius:0;}
 }
+.mk-apps-panel{max-width:1160px;margin:0 auto 52px;padding:40px 28px;background:#fff;border-radius:24px;box-shadow:0 8px 40px rgba(10,77,140,0.13);border:1px solid rgba(10,77,140,0.08);}
+.mk-apps-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(88px,1fr));gap:26px 12px;justify-items:center;max-width:1000px;margin:0 auto;}
+.mk-app-icon{display:flex;flex-direction:column;align-items:center;gap:9px;text-decoration:none;cursor:pointer;width:100%;max-width:92px;}
+.mk-app-icon-tile{width:76px;height:76px;border-radius:20px;background:linear-gradient(180deg,#ffffff,#f8fafc);display:flex;align-items:center;justify-content:center;padding:15px;box-shadow:0 1px 2px rgba(10,20,40,0.06),0 8px 18px rgba(10,20,40,0.09);border:1px solid rgba(10,20,40,0.05);transition:transform .25s cubic-bezier(.34,1.56,.64,1),box-shadow .25s,border-color .25s;}
+.mk-app-icon-tile img{width:100%;height:100%;object-fit:contain;}
+.mk-app-icon:hover .mk-app-icon-tile{transform:translateY(-5px) scale(1.08);box-shadow:0 6px 14px rgba(10,20,40,0.1),0 18px 32px rgba(10,77,140,0.18);border-color:rgba(26,146,102,0.3);}
+.mk-app-icon-label{font-size:11px;font-weight:700;color:#4B5563;text-align:center;line-height:1.25;letter-spacing:-0.1px;}
+.mk-app-icon:hover .mk-app-icon-label{color:#1A9266;}
+@media (max-width:640px){
+  .mk-apps-panel{padding:30px 16px;border-radius:20px;}
+  .mk-apps-grid{grid-template-columns:repeat(4,1fr);gap:20px 6px;}
+  .mk-app-icon-tile{width:64px;height:64px;border-radius:17px;padding:12px;}
+}
 </style>
 <section id="projeler" style="background:#fff;padding-bottom:44px;overflow:hidden;">
   <!-- Section heading -->
@@ -810,10 +823,32 @@
     <h2 class="font-manrope" style="font-weight:800;font-size:clamp(28px,4vw,46px);color:#111827;margin:14px 0 10px;line-height:1.1;" data-i18n="pro.title">Жобалар</h2>
     <p style="color:#6B7280;font-size:15px;max-width:500px;margin:0 auto;line-height:1.6;" data-i18n="pro.sub">Түркиядан Орта Азияға дейін — бірлесіп жұмыс жасаған компаниялар</p>
   </div>
-  <!-- sss.png — fully visible, no overlay -->
-  <div style="max-width:1160px;margin:0 auto 52px;padding:0 24px;">
-    <div style="border-radius:20px;overflow:hidden;box-shadow:0 8px 40px rgba(10,77,140,0.13);border:1px solid rgba(10,77,140,0.08);">
-      <img src="sss.png" alt="Серіктес компаниялар" style="width:100%;display:block;height:auto;"/>
+  <!-- Live app-icon style overview grid — click an icon to jump to its detail card below -->
+  <div class="mk-apps-panel">
+    <div class="mk-apps-grid">
+      <a href="javascript:void(0)" onclick="mkFlashProj(0)" class="mk-app-icon"><div class="mk-app-icon-tile"><img src="imeges/logo/semey_meat.png" alt="Semey Meat Company"/></div><span class="mk-app-icon-label">Semey Meat Company</span></a>
+      <a href="javascript:void(0)" onclick="mkFlashProj(1)" class="mk-app-icon"><div class="mk-app-icon-tile"><img src="imeges/logo/sok_logo.png" alt="ŞOK Market"/></div><span class="mk-app-icon-label">ŞOK Market</span></a>
+      <a href="javascript:void(0)" onclick="mkFlashProj(2)" class="mk-app-icon"><div class="mk-app-icon-tile"><img src="imeges/logo/astor_logo_v2.png" alt="Astoras"/></div><span class="mk-app-icon-label">Astoras</span></a>
+      <a href="javascript:void(0)" onclick="mkFlashProj(3)" class="mk-app-icon"><div class="mk-app-icon-tile"><img src="imeges/logo/ECO.png" alt="Ecober"/></div><span class="mk-app-icon-label">Ecober</span></a>
+      <a href="javascript:void(0)" onclick="mkFlashProj(4)" class="mk-app-icon"><div class="mk-app-icon-tile"><img src="imeges/logo/migros_ext.png" alt="MIGROS"/></div><span class="mk-app-icon-label">MIGROS</span></a>
+      <a href="javascript:void(0)" onclick="mkFlashProj(5)" class="mk-app-icon"><div class="mk-app-icon-tile"><img src="imeges/logo/migros_ext.png" alt="Migros · Anadolu Holding"/></div><span class="mk-app-icon-label">Migros · Anadolu</span></a>
+      <a href="javascript:void(0)" onclick="mkFlashProj(6)" class="mk-app-icon"><div class="mk-app-icon-tile"><img src="imeges/logo/obase.png" alt="obase"/></div><span class="mk-app-icon-label">obase</span></a>
+      <a href="javascript:void(0)" onclick="mkFlashProj(7)" class="mk-app-icon"><div class="mk-app-icon-tile"><img src="imeges/logo/encore.png" alt="encore.com.tr"/></div><span class="mk-app-icon-label">encore.com.tr</span></a>
+      <a href="javascript:void(0)" onclick="mkFlashProj(8)" class="mk-app-icon"><div class="mk-app-icon-tile"><img src="imeges/logo/ashktyr.png" alt="АШК"/></div><span class="mk-app-icon-label">АШК</span></a>
+      <a href="javascript:void(0)" onclick="mkFlashProj(9)" class="mk-app-icon"><div class="mk-app-icon-tile"><img src="imeges/logo/nurbank_logo.svg" alt="Nurbank"/></div><span class="mk-app-icon-label">Nurbank</span></a>
+      <a href="javascript:void(0)" onclick="mkFlashProj(10)" class="mk-app-icon"><div class="mk-app-icon-tile"><img src="imeges/logo/evim_logo.svg" alt="Evim KZ"/></div><span class="mk-app-icon-label">Evim KZ</span></a>
+      <a href="javascript:void(0)" onclick="mkFlashProj(11)" class="mk-app-icon"><div class="mk-app-icon-tile"><img src="imeges/logo/reg.jpg" alt="Regardal"/></div><span class="mk-app-icon-label">Regardal</span></a>
+      <a href="javascript:void(0)" onclick="mkFlashProj(12)" class="mk-app-icon"><div class="mk-app-icon-tile"><img src="imeges/RAMSORE  ONLINE/RAMON2.png" alt="Ramstore Online"/></div><span class="mk-app-icon-label">Ramstore Online</span></a>
+      <a href="javascript:void(0)" onclick="mkFlashProj(13)" class="mk-app-icon"><div class="mk-app-icon-tile"><img src="imeges/logo/ramstore_allin.png" alt="Ramstore Social"/></div><span class="mk-app-icon-label">Ramstore Social</span></a>
+      <a href="javascript:void(0)" onclick="mkFlashProj(14)" class="mk-app-icon"><div class="mk-app-icon-tile"><img src="logo_aycom2.png" alt="AYCOM"/></div><span class="mk-app-icon-label">AYCOM</span></a>
+      <a href="javascript:void(0)" onclick="mkFlashProj(15)" class="mk-app-icon"><div class="mk-app-icon-tile"><img src="imeges/logo/jaqyn_logo.svg" alt="Jaqyn"/></div><span class="mk-app-icon-label">Jaqyn</span></a>
+      <a href="javascript:void(0)" onclick="mkFlashProj(16)" class="mk-app-icon"><div class="mk-app-icon-tile"><img src="imeges/logo/alatau_logo.svg" alt="Алатау Оптомаркет"/></div><span class="mk-app-icon-label">Алатау Оптомаркет</span></a>
+      <a href="javascript:void(0)" onclick="mkFlashProj(17)" class="mk-app-icon"><div class="mk-app-icon-tile"><img src="imeges/logo/ncr.png" alt="NCR"/></div><span class="mk-app-icon-label">NCR</span></a>
+      <a href="javascript:void(0)" onclick="mkFlashProj(18)" class="mk-app-icon"><div class="mk-app-icon-tile"><img src="imeges/logo/asu.jpg" alt="Asia Auto Group"/></div><span class="mk-app-icon-label">Asia Auto Group</span></a>
+      <a href="javascript:void(0)" onclick="mkFlashProj(19)" class="mk-app-icon"><div class="mk-app-icon-tile"><img src="imeges/logo/ag.png" alt="Anadolu Group"/></div><span class="mk-app-icon-label">Anadolu Group</span></a>
+      <a href="javascript:void(0)" onclick="mkFlashProj(20)" class="mk-app-icon"><div class="mk-app-icon-tile"><img src="imeges/logo/as.png" alt="Akinsoft"/></div><span class="mk-app-icon-label">Akinsoft</span></a>
+      <a href="javascript:void(0)" onclick="mkFlashProj(21)" class="mk-app-icon"><div class="mk-app-icon-tile"><img src="imeges/logo/koc.png" alt="Koç Holding"/></div><span class="mk-app-icon-label">Koç Holding</span></a>
+      <a href="javascript:void(0)" onclick="mkFlashProj(22)" class="mk-app-icon"><div class="mk-app-icon-tile"><img src="imeges/logo/hitach.png" alt="Hitachi"/></div><span class="mk-app-icon-label">Hitachi</span></a>
     </div>
   </div>
 
@@ -826,7 +861,7 @@
 
       <!-- Semey Meat Company -->
       <div class="mk-card p-5 flex flex-col items-center text-center reveal hover:-translate-y-1 transition-all">
-        <div style="height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;">
+        <div style="height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;background:linear-gradient(180deg,#ffffff,#f8fafc);border-radius:16px;box-shadow:0 1px 2px rgba(10,20,40,0.05),0 6px 14px rgba(10,20,40,0.07);border:1px solid rgba(10,20,40,0.045);padding:6px;">
           <img src="imeges/logo/semey_meat.png" alt="Semey Meat Company" style="max-height:64px;max-width:110px;object-fit:contain;" loading="lazy"/>
         </div>
         <div class="font-bold text-gray-900 text-sm mb-1">Semey Meat Company</div>
@@ -836,7 +871,7 @@
 
       <!-- ŞOK Market -->
       <div class="mk-card p-5 flex flex-col items-center text-center reveal hover:-translate-y-1 transition-all">
-        <div style="height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;">
+        <div style="height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;background:linear-gradient(180deg,#ffffff,#f8fafc);border-radius:16px;box-shadow:0 1px 2px rgba(10,20,40,0.05),0 6px 14px rgba(10,20,40,0.07);border:1px solid rgba(10,20,40,0.045);padding:6px;">
           <img src="imeges/logo/sok_logo.png" alt="ŞOK Market" style="max-height:56px;max-width:120px;object-fit:contain;" loading="lazy"/>
         </div>
         <div class="font-bold text-gray-900 text-sm mb-1">ŞOK Market</div>
@@ -846,7 +881,7 @@
 
       <!-- Astoras -->
       <div class="mk-card p-5 flex flex-col items-center text-center reveal hover:-translate-y-1 transition-all">
-        <div style="height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;">
+        <div style="height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;background:linear-gradient(180deg,#ffffff,#f8fafc);border-radius:16px;box-shadow:0 1px 2px rgba(10,20,40,0.05),0 6px 14px rgba(10,20,40,0.07);border:1px solid rgba(10,20,40,0.045);padding:6px;">
           <img src="imeges/logo/astor_logo_v2.png" alt="Astoras" style="max-height:52px;max-width:130px;object-fit:contain;" loading="lazy"/>
         </div>
         <div class="font-bold text-gray-900 text-sm mb-1">Astoras</div>
@@ -856,7 +891,7 @@
 
       <!-- Ecober -->
       <div class="mk-card p-5 flex flex-col items-center text-center reveal hover:-translate-y-1 transition-all">
-        <div style="height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;">
+        <div style="height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;background:linear-gradient(180deg,#ffffff,#f8fafc);border-radius:16px;box-shadow:0 1px 2px rgba(10,20,40,0.05),0 6px 14px rgba(10,20,40,0.07);border:1px solid rgba(10,20,40,0.045);padding:6px;">
           <img src="imeges/logo/ECO.png" alt="Ecober" style="max-height:62px;max-width:180px;object-fit:contain;" loading="lazy"/>
         </div>
         <div class="font-bold text-gray-900 text-sm mb-1">Ecober</div>
@@ -866,7 +901,7 @@
 
       <!-- Migros -->
       <div class="mk-card p-5 flex flex-col items-center text-center reveal hover:-translate-y-1 transition-all">
-        <div style="height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;">
+        <div style="height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;background:linear-gradient(180deg,#ffffff,#f8fafc);border-radius:16px;box-shadow:0 1px 2px rgba(10,20,40,0.05),0 6px 14px rgba(10,20,40,0.07);border:1px solid rgba(10,20,40,0.045);padding:6px;">
           <img src="imeges/logo/migros_ext.png" alt="MIGROS" style="max-height:64px;max-width:170px;object-fit:contain;" loading="lazy"/>
         </div>
         <div class="font-bold text-gray-900 text-sm mb-1">MIGROS</div>
@@ -876,7 +911,7 @@
 
       <!-- Migros Anadolu -->
       <div class="mk-card p-5 flex flex-col items-center text-center reveal hover:-translate-y-1 transition-all">
-        <div style="height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;">
+        <div style="height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;background:linear-gradient(180deg,#ffffff,#f8fafc);border-radius:16px;box-shadow:0 1px 2px rgba(10,20,40,0.05),0 6px 14px rgba(10,20,40,0.07);border:1px solid rgba(10,20,40,0.045);padding:6px;">
           <img src="imeges/logo/migros_ext.png" alt="Migros Anadolu" style="max-height:64px;max-width:170px;object-fit:contain;" loading="lazy"/>
         </div>
         <div class="font-bold text-gray-900 text-sm mb-1">Migros · Anadolu Holding</div>
@@ -886,7 +921,7 @@
 
       <!-- obase -->
       <div class="mk-card p-5 flex flex-col items-center text-center reveal hover:-translate-y-1 transition-all">
-        <div style="height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;">
+        <div style="height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;background:linear-gradient(180deg,#ffffff,#f8fafc);border-radius:16px;box-shadow:0 1px 2px rgba(10,20,40,0.05),0 6px 14px rgba(10,20,40,0.07);border:1px solid rgba(10,20,40,0.045);padding:6px;">
           <img src="imeges/logo/obase.png" alt="obase" style="max-height:56px;max-width:120px;object-fit:contain;" loading="lazy"/>
         </div>
         <div class="font-bold text-gray-900 text-sm mb-1">obase</div>
@@ -896,7 +931,7 @@
 
       <!-- encore -->
       <div class="mk-card p-5 flex flex-col items-center text-center reveal hover:-translate-y-1 transition-all">
-        <div style="height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;">
+        <div style="height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;background:linear-gradient(180deg,#ffffff,#f8fafc);border-radius:16px;box-shadow:0 1px 2px rgba(10,20,40,0.05),0 6px 14px rgba(10,20,40,0.07);border:1px solid rgba(10,20,40,0.045);padding:6px;">
           <img src="imeges/logo/encore.png" alt="encore" style="max-height:52px;max-width:130px;object-fit:contain;" loading="lazy"/>
         </div>
         <div class="font-bold text-gray-900 text-sm mb-1">encore.com.tr</div>
@@ -906,7 +941,7 @@
 
       <!-- ASHK -->
       <div class="mk-card p-5 flex flex-col items-center text-center reveal hover:-translate-y-1 transition-all">
-        <div style="height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;">
+        <div style="height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;background:linear-gradient(180deg,#ffffff,#f8fafc);border-radius:16px;box-shadow:0 1px 2px rgba(10,20,40,0.05),0 6px 14px rgba(10,20,40,0.07);border:1px solid rgba(10,20,40,0.045);padding:6px;">
           <img src="imeges/logo/ashktyr.png" alt="АШК" style="max-height:56px;max-width:130px;object-fit:contain;" loading="lazy"/>
         </div>
         <div class="font-bold text-gray-900 text-sm mb-1">АШК</div>
@@ -916,7 +951,7 @@
 
       <!-- Nurbank -->
       <div class="mk-card p-5 flex flex-col items-center text-center reveal hover:-translate-y-1 transition-all">
-        <div style="height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;">
+        <div style="height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;background:linear-gradient(180deg,#ffffff,#f8fafc);border-radius:16px;box-shadow:0 1px 2px rgba(10,20,40,0.05),0 6px 14px rgba(10,20,40,0.07);border:1px solid rgba(10,20,40,0.045);padding:6px;">
           <img src="imeges/logo/nurbank_logo.svg" alt="Nurbank" style="max-height:40px;max-width:130px;object-fit:contain;" loading="lazy"/>
         </div>
         <div class="font-bold text-gray-900 text-sm mb-1">Nurbank</div>
@@ -926,7 +961,7 @@
 
       <!-- Evim KZ -->
       <div class="mk-card p-5 flex flex-col items-center text-center reveal hover:-translate-y-1 transition-all">
-        <div style="height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;">
+        <div style="height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;background:linear-gradient(180deg,#ffffff,#f8fafc);border-radius:16px;box-shadow:0 1px 2px rgba(10,20,40,0.05),0 6px 14px rgba(10,20,40,0.07);border:1px solid rgba(10,20,40,0.045);padding:6px;">
           <img src="imeges/logo/evim_logo.svg" alt="Evim KZ" style="max-height:60px;max-width:130px;object-fit:contain;" loading="lazy"/>
         </div>
         <div class="font-bold text-gray-900 text-sm mb-1">Evim KZ</div>
@@ -936,7 +971,7 @@
 
       <!-- Regardal -->
       <div class="mk-card p-5 flex flex-col items-center text-center reveal hover:-translate-y-1 transition-all">
-        <div style="height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;">
+        <div style="height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;background:linear-gradient(180deg,#ffffff,#f8fafc);border-radius:16px;box-shadow:0 1px 2px rgba(10,20,40,0.05),0 6px 14px rgba(10,20,40,0.07);border:1px solid rgba(10,20,40,0.045);padding:6px;">
           <img src="imeges/logo/reg.jpg" alt="Regardal" style="max-height:64px;max-width:64px;object-fit:contain;border-radius:50%;" loading="lazy"/>
         </div>
         <div class="font-bold text-gray-900 text-sm mb-1">Regardal</div>
@@ -946,7 +981,7 @@
 
       <!-- Ramstore Online -->
       <div class="mk-card p-5 flex flex-col items-center text-center reveal hover:-translate-y-1 transition-all">
-        <div style="height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;">
+        <div style="height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;background:linear-gradient(180deg,#ffffff,#f8fafc);border-radius:16px;box-shadow:0 1px 2px rgba(10,20,40,0.05),0 6px 14px rgba(10,20,40,0.07);border:1px solid rgba(10,20,40,0.045);padding:6px;">
           <img src="imeges/RAMSORE  ONLINE/RAMON2.png" alt="Ramstore Online" style="max-height:80px;max-width:72px;object-fit:contain;border-radius:8px;" loading="lazy"/>
         </div>
         <div class="font-bold text-gray-900 text-sm mb-1">Ramstore Online</div>
@@ -956,7 +991,7 @@
 
       <!-- Ramstore Social -->
       <div class="mk-card p-5 flex flex-col items-center text-center reveal hover:-translate-y-1 transition-all">
-        <div style="height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;">
+        <div style="height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;background:linear-gradient(180deg,#ffffff,#f8fafc);border-radius:16px;box-shadow:0 1px 2px rgba(10,20,40,0.05),0 6px 14px rgba(10,20,40,0.07);border:1px solid rgba(10,20,40,0.045);padding:6px;">
           <img src="imeges/logo/ramstore_allin.png" alt="Ramstore ALL in" style="max-height:64px;max-width:140px;object-fit:contain;" loading="lazy"/>
         </div>
         <div class="font-bold text-gray-900 text-sm mb-1">Ramstore Social</div>
@@ -966,7 +1001,7 @@
 
       <!-- AYCOM -->
       <div class="mk-card p-5 flex flex-col items-center text-center reveal hover:-translate-y-1 transition-all">
-        <div style="height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;">
+        <div style="height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;background:linear-gradient(180deg,#ffffff,#f8fafc);border-radius:16px;box-shadow:0 1px 2px rgba(10,20,40,0.05),0 6px 14px rgba(10,20,40,0.07);border:1px solid rgba(10,20,40,0.045);padding:6px;">
           <img src="logo_aycom2.png" alt="AYCOM" style="max-height:56px;max-width:140px;object-fit:contain;" loading="lazy"/>
         </div>
         <div class="font-bold text-gray-900 text-sm mb-1">AYCOM</div>
@@ -976,7 +1011,7 @@
 
       <!-- Jaqyn -->
       <div class="mk-card p-5 flex flex-col items-center text-center reveal hover:-translate-y-1 transition-all">
-        <div style="height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;">
+        <div style="height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;background:linear-gradient(180deg,#ffffff,#f8fafc);border-radius:16px;box-shadow:0 1px 2px rgba(10,20,40,0.05),0 6px 14px rgba(10,20,40,0.07);border:1px solid rgba(10,20,40,0.045);padding:6px;">
           <img src="imeges/logo/jaqyn_logo.svg" alt="Jaqyn" style="max-height:60px;max-width:140px;object-fit:contain;" loading="lazy"/>
         </div>
         <div class="font-bold text-gray-900 text-sm mb-1">Jaqyn</div>
@@ -986,7 +1021,7 @@
 
       <!-- Алатау -->
       <div class="mk-card p-5 flex flex-col items-center text-center reveal hover:-translate-y-1 transition-all">
-        <div style="height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;">
+        <div style="height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;background:linear-gradient(180deg,#ffffff,#f8fafc);border-radius:16px;box-shadow:0 1px 2px rgba(10,20,40,0.05),0 6px 14px rgba(10,20,40,0.07);border:1px solid rgba(10,20,40,0.045);padding:6px;">
           <img src="imeges/logo/alatau_logo.svg" alt="Алатау" style="max-height:60px;max-width:60px;object-fit:contain;" loading="lazy"/>
         </div>
         <div class="font-bold text-gray-900 text-sm mb-1">Алатау Оптомаркет</div>
@@ -996,7 +1031,7 @@
 
       <!-- NCR -->
       <div class="mk-card p-5 flex flex-col items-center text-center reveal hover:-translate-y-1 transition-all">
-        <div style="height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;">
+        <div style="height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;background:linear-gradient(180deg,#ffffff,#f8fafc);border-radius:16px;box-shadow:0 1px 2px rgba(10,20,40,0.05),0 6px 14px rgba(10,20,40,0.07);border:1px solid rgba(10,20,40,0.045);padding:6px;">
           <img src="imeges/logo/ncr.png" alt="NCR" style="max-height:64px;max-width:64px;object-fit:contain;border-radius:10px;" loading="lazy"/>
         </div>
         <div class="font-bold text-gray-900 text-sm mb-1">NCR</div>
@@ -1006,7 +1041,7 @@
 
       <!-- Asia Auto Group -->
       <div class="mk-card p-5 flex flex-col items-center text-center reveal hover:-translate-y-1 transition-all">
-        <div style="height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;">
+        <div style="height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;background:linear-gradient(180deg,#ffffff,#f8fafc);border-radius:16px;box-shadow:0 1px 2px rgba(10,20,40,0.05),0 6px 14px rgba(10,20,40,0.07);border:1px solid rgba(10,20,40,0.045);padding:6px;">
           <img src="imeges/logo/asu.jpg" alt="Asia Auto Group" style="max-height:64px;max-width:64px;object-fit:contain;border-radius:10px;" loading="lazy"/>
         </div>
         <div class="font-bold text-gray-900 text-sm mb-1">Asia Auto Group</div>
@@ -1016,7 +1051,7 @@
 
       <!-- Anadolu Group -->
       <div class="mk-card p-5 flex flex-col items-center text-center reveal hover:-translate-y-1 transition-all">
-        <div style="height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;">
+        <div style="height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;background:linear-gradient(180deg,#ffffff,#f8fafc);border-radius:16px;box-shadow:0 1px 2px rgba(10,20,40,0.05),0 6px 14px rgba(10,20,40,0.07);border:1px solid rgba(10,20,40,0.045);padding:6px;">
           <img src="imeges/logo/ag.png" alt="Anadolu Group" style="max-height:60px;max-width:160px;object-fit:contain;" loading="lazy"/>
         </div>
         <div class="font-bold text-gray-900 text-sm mb-1">Anadolu Group</div>
@@ -1026,7 +1061,7 @@
 
       <!-- Akinsoft -->
       <div class="mk-card p-5 flex flex-col items-center text-center reveal hover:-translate-y-1 transition-all">
-        <div style="height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;">
+        <div style="height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;background:linear-gradient(180deg,#ffffff,#f8fafc);border-radius:16px;box-shadow:0 1px 2px rgba(10,20,40,0.05),0 6px 14px rgba(10,20,40,0.07);border:1px solid rgba(10,20,40,0.045);padding:6px;">
           <img src="imeges/logo/as.png" alt="Akinsoft" style="max-height:60px;max-width:160px;object-fit:contain;" loading="lazy"/>
         </div>
         <div class="font-bold text-gray-900 text-sm mb-1">Akinsoft</div>
@@ -1036,7 +1071,7 @@
 
       <!-- Koç Holding -->
       <div class="mk-card p-5 flex flex-col items-center text-center reveal hover:-translate-y-1 transition-all">
-        <div style="height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;">
+        <div style="height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;background:linear-gradient(180deg,#ffffff,#f8fafc);border-radius:16px;box-shadow:0 1px 2px rgba(10,20,40,0.05),0 6px 14px rgba(10,20,40,0.07);border:1px solid rgba(10,20,40,0.045);padding:6px;">
           <img src="imeges/logo/koc.png" alt="Koç Holding" style="max-height:56px;max-width:160px;object-fit:contain;" loading="lazy"/>
         </div>
         <div class="font-bold text-gray-900 text-sm mb-1">Koç Holding</div>
@@ -1046,7 +1081,7 @@
 
       <!-- Hitachi -->
       <div class="mk-card p-5 flex flex-col items-center text-center reveal hover:-translate-y-1 transition-all">
-        <div style="height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;">
+        <div style="height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;background:linear-gradient(180deg,#ffffff,#f8fafc);border-radius:16px;box-shadow:0 1px 2px rgba(10,20,40,0.05),0 6px 14px rgba(10,20,40,0.07);border:1px solid rgba(10,20,40,0.045);padding:6px;">
           <img src="imeges/logo/hitach.png" alt="Hitachi" style="max-height:60px;max-width:160px;object-fit:contain;" loading="lazy"/>
         </div>
         <div class="font-bold text-gray-900 text-sm mb-1">Hitachi</div>
@@ -2650,6 +2685,18 @@ function mkFlash(id) {
     el.classList.add('mk-flash');
     setTimeout(function () { el.classList.remove('mk-flash'); }, 1500);
   }, 500);
+}
+
+function mkFlashProj(idx) {
+  var cards = document.querySelectorAll('#projeler .mk-device-content .mk-card');
+  var el = cards[idx];
+  if (!el) return;
+  el.classList.add('mk-card-target');
+  el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  setTimeout(function () {
+    el.classList.add('mk-flash');
+    setTimeout(function () { el.classList.remove('mk-flash'); }, 1500);
+  }, 450);
 }
 
 function pickLang(lang) {
