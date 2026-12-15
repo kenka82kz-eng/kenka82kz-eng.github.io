@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="kk" data-lang="kk">
 <head>
   <meta charset="UTF-8"/>
@@ -802,10 +802,10 @@
   .mk-device-cam,.mk-device-base{display:none;}
   .mk-device-content{background:none;padding:0;border-radius:0;}
 }
-.mk-apps-panel{padding:30px 28px 34px;border-bottom:1px solid rgba(10,20,40,0.08);}
+.mk-apps-panel{padding:30px 28px 34px;}
 .mk-apps-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(88px,1fr));gap:26px 12px;justify-items:center;max-width:1000px;margin:0 auto;}
 .mk-app-icon{display:flex;flex-direction:column;align-items:center;gap:9px;text-decoration:none;cursor:pointer;width:100%;max-width:92px;}
-.mk-app-icon-tile{width:76px;height:76px;border-radius:20px;background:linear-gradient(180deg,#ffffff,#f8fafc);display:flex;align-items:center;justify-content:center;padding:15px;box-shadow:0 1px 2px rgba(10,20,40,0.06),0 8px 18px rgba(10,20,40,0.09);border:1px solid rgba(10,20,40,0.05);transition:transform .25s cubic-bezier(.34,1.56,.64,1),box-shadow .25s,border-color .25s;}
+.mk-app-icon-tile{width:76px;height:76px;border-radius:20px;background:linear-gradient(180deg,#ffffff,#f8fafc);display:flex;align-items:center;justify-content:center;padding:11px;box-shadow:0 1px 2px rgba(10,20,40,0.06),0 8px 18px rgba(10,20,40,0.09);border:1px solid rgba(10,20,40,0.05);transition:transform .25s cubic-bezier(.34,1.56,.64,1),box-shadow .25s,border-color .25s;}
 .mk-app-icon-tile img{width:100%;height:100%;object-fit:contain;}
 .mk-app-icon:hover .mk-app-icon-tile{transform:translateY(-5px) scale(1.08);box-shadow:0 6px 14px rgba(10,20,40,0.1),0 18px 32px rgba(10,77,140,0.18);border-color:rgba(26,146,102,0.3);}
 .mk-app-icon-label{font-size:11px;font-weight:700;color:#4B5563;text-align:center;line-height:1.25;letter-spacing:-0.1px;}
@@ -813,10 +813,10 @@
 @media (max-width:640px){
   .mk-apps-panel{padding:22px 16px 26px;}
   .mk-apps-grid{grid-template-columns:repeat(4,1fr);gap:20px 6px;}
-  .mk-app-icon-tile{width:64px;height:64px;border-radius:17px;padding:12px;}
+  .mk-app-icon-tile{width:64px;height:64px;border-radius:17px;padding:9px;}
 }
 @media (max-width:860px){
-  .mk-apps-panel{border-bottom-color:rgba(10,20,40,0.1);}
+  .mk-apps-panel{border-bottom:1px solid rgba(10,20,40,0.1);padding-bottom:26px;margin-bottom:6px;}
 }
 </style>
 <section id="projeler" style="background:#fff;padding-bottom:44px;overflow:hidden;">
@@ -826,7 +826,7 @@
     <h2 class="font-manrope" style="font-weight:800;font-size:clamp(28px,4vw,46px);color:#111827;margin:14px 0 10px;line-height:1.1;" data-i18n="pro.title">Жобалар</h2>
     <p style="color:#6B7280;font-size:15px;max-width:500px;margin:0 auto;line-height:1.6;" data-i18n="pro.sub">Түркиядан Орта Азияға дейін — бірлесіп жұмыс жасаған компаниялар</p>
   </div>
-  <!-- Both the icon overview and the detail cards live inside one MacBook screen -->
+  <!-- Live app-icon style overview grid — its own MacBook screen -->
   <div class="mk-device-frame">
   <div class="mk-device-screen">
     <div class="mk-device-cam"></div>
@@ -858,14 +858,23 @@
       <a href="javascript:void(0)" onclick="mkFlashProj(22)" class="mk-app-icon"><div class="mk-app-icon-tile"><img src="imeges/logo/hitach.png" alt="Hitachi"/></div><span class="mk-app-icon-label">Hitachi</span></a>
     </div>
   </div>
+    </div>
+  </div>
+  <div class="mk-device-base"><div class="mk-device-notch"></div></div>
+  </div>
 
+  <!-- Detail cards — a separate MacBook screen below -->
+  <div class="mk-device-frame" style="margin-top:36px;">
+  <div class="mk-device-screen">
+    <div class="mk-device-cam"></div>
+    <div class="mk-device-content">
   <div class="max-w-5xl mx-auto px-6 pt-8">
     <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-5">
 
       <!-- Semey Meat Company -->
       <div class="mk-card p-5 flex flex-col items-center text-center reveal hover:-translate-y-1 transition-all">
         <div style="height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;background:linear-gradient(180deg,#ffffff,#f8fafc);border-radius:16px;box-shadow:0 1px 2px rgba(10,20,40,0.05),0 6px 14px rgba(10,20,40,0.07);border:1px solid rgba(10,20,40,0.045);padding:6px;">
-          <img src="imeges/logo/semey_meat.png" alt="Semey Meat Company" style="max-height:64px;max-width:110px;object-fit:contain;" loading="lazy"/>
+          <img src="imeges/logo/semey_meat.png" alt="Semey Meat Company" style="max-height:60px;max-width:150px;object-fit:contain;" loading="lazy"/>
         </div>
         <div class="font-bold text-gray-900 text-sm mb-1">Semey Meat Company</div>
         <div class="text-xs text-gray-400 mb-4 leading-snug" data-i18n="pro.semey">Қазақстан · Ет өнімдері</div>
@@ -875,7 +884,7 @@
       <!-- ŞOK Market -->
       <div class="mk-card p-5 flex flex-col items-center text-center reveal hover:-translate-y-1 transition-all">
         <div style="height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;background:linear-gradient(180deg,#ffffff,#f8fafc);border-radius:16px;box-shadow:0 1px 2px rgba(10,20,40,0.05),0 6px 14px rgba(10,20,40,0.07);border:1px solid rgba(10,20,40,0.045);padding:6px;">
-          <img src="imeges/logo/sok_logo.png" alt="ŞOK Market" style="max-height:56px;max-width:120px;object-fit:contain;" loading="lazy"/>
+          <img src="imeges/logo/sok_logo.png" alt="ŞOK Market" style="max-height:60px;max-width:150px;object-fit:contain;" loading="lazy"/>
         </div>
         <div class="font-bold text-gray-900 text-sm mb-1">ŞOK Market</div>
         <div class="text-xs text-gray-400 mb-4 leading-snug" data-i18n="pro.sok">Türkiye · WMS жобасы</div>
@@ -885,7 +894,7 @@
       <!-- Astoras -->
       <div class="mk-card p-5 flex flex-col items-center text-center reveal hover:-translate-y-1 transition-all">
         <div style="height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;background:linear-gradient(180deg,#ffffff,#f8fafc);border-radius:16px;box-shadow:0 1px 2px rgba(10,20,40,0.05),0 6px 14px rgba(10,20,40,0.07);border:1px solid rgba(10,20,40,0.045);padding:6px;">
-          <img src="imeges/logo/astor_logo_v2.png" alt="Astoras" style="max-height:52px;max-width:130px;object-fit:contain;" loading="lazy"/>
+          <img src="imeges/logo/astor_logo_v2.png" alt="Astoras" style="max-height:60px;max-width:150px;object-fit:contain;" loading="lazy"/>
         </div>
         <div class="font-bold text-gray-900 text-sm mb-1">Astoras</div>
         <div class="text-xs text-gray-400 mb-4 leading-snug" data-i18n="pro.astoras">Türkiye · Серіктес</div>
@@ -895,7 +904,7 @@
       <!-- Ecober -->
       <div class="mk-card p-5 flex flex-col items-center text-center reveal hover:-translate-y-1 transition-all">
         <div style="height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;background:linear-gradient(180deg,#ffffff,#f8fafc);border-radius:16px;box-shadow:0 1px 2px rgba(10,20,40,0.05),0 6px 14px rgba(10,20,40,0.07);border:1px solid rgba(10,20,40,0.045);padding:6px;">
-          <img src="imeges/logo/ECO.png" alt="Ecober" style="max-height:62px;max-width:180px;object-fit:contain;" loading="lazy"/>
+          <img src="imeges/logo/ECO.png" alt="Ecober" style="max-height:60px;max-width:150px;object-fit:contain;" loading="lazy"/>
         </div>
         <div class="font-bold text-gray-900 text-sm mb-1">Ecober</div>
         <div class="text-xs text-gray-400 mb-4 leading-snug" data-i18n="pro.ecober">Орта Азия · HoReCa</div>
@@ -905,7 +914,7 @@
       <!-- Migros -->
       <div class="mk-card p-5 flex flex-col items-center text-center reveal hover:-translate-y-1 transition-all">
         <div style="height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;background:linear-gradient(180deg,#ffffff,#f8fafc);border-radius:16px;box-shadow:0 1px 2px rgba(10,20,40,0.05),0 6px 14px rgba(10,20,40,0.07);border:1px solid rgba(10,20,40,0.045);padding:6px;">
-          <img src="imeges/logo/migros_ext.png" alt="MIGROS" style="max-height:64px;max-width:170px;object-fit:contain;" loading="lazy"/>
+          <img src="imeges/logo/migros_ext.png" alt="MIGROS" style="max-height:60px;max-width:150px;object-fit:contain;" loading="lazy"/>
         </div>
         <div class="font-bold text-gray-900 text-sm mb-1">MIGROS</div>
         <div class="text-xs text-gray-400 mb-4 leading-snug" data-i18n="pro.migros">Türkiye · Retail</div>
@@ -915,7 +924,7 @@
       <!-- Migros Anadolu -->
       <div class="mk-card p-5 flex flex-col items-center text-center reveal hover:-translate-y-1 transition-all">
         <div style="height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;background:linear-gradient(180deg,#ffffff,#f8fafc);border-radius:16px;box-shadow:0 1px 2px rgba(10,20,40,0.05),0 6px 14px rgba(10,20,40,0.07);border:1px solid rgba(10,20,40,0.045);padding:6px;">
-          <img src="imeges/logo/migros_ext.png" alt="Migros Anadolu" style="max-height:64px;max-width:170px;object-fit:contain;" loading="lazy"/>
+          <img src="imeges/logo/migros_ext.png" alt="Migros Anadolu" style="max-height:60px;max-width:150px;object-fit:contain;" loading="lazy"/>
         </div>
         <div class="font-bold text-gray-900 text-sm mb-1">Migros · Anadolu Holding</div>
         <div class="text-xs text-gray-400 mb-4 leading-snug" data-i18n="pro.migros_an">Türkiye · MIGROS · Anadolu Holding</div>
@@ -925,7 +934,7 @@
       <!-- obase -->
       <div class="mk-card p-5 flex flex-col items-center text-center reveal hover:-translate-y-1 transition-all">
         <div style="height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;background:linear-gradient(180deg,#ffffff,#f8fafc);border-radius:16px;box-shadow:0 1px 2px rgba(10,20,40,0.05),0 6px 14px rgba(10,20,40,0.07);border:1px solid rgba(10,20,40,0.045);padding:6px;">
-          <img src="imeges/logo/obase.png" alt="obase" style="max-height:56px;max-width:120px;object-fit:contain;" loading="lazy"/>
+          <img src="imeges/logo/obase.png" alt="obase" style="max-height:60px;max-width:150px;object-fit:contain;" loading="lazy"/>
         </div>
         <div class="font-bold text-gray-900 text-sm mb-1">obase</div>
         <div class="text-xs text-gray-400 mb-4 leading-snug" data-i18n="pro.obase">Türkiye · Retail DB</div>
@@ -935,7 +944,7 @@
       <!-- encore -->
       <div class="mk-card p-5 flex flex-col items-center text-center reveal hover:-translate-y-1 transition-all">
         <div style="height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;background:linear-gradient(180deg,#ffffff,#f8fafc);border-radius:16px;box-shadow:0 1px 2px rgba(10,20,40,0.05),0 6px 14px rgba(10,20,40,0.07);border:1px solid rgba(10,20,40,0.045);padding:6px;">
-          <img src="imeges/logo/encore.png" alt="encore" style="max-height:52px;max-width:130px;object-fit:contain;" loading="lazy"/>
+          <img src="imeges/logo/encore.png" alt="encore" style="max-height:60px;max-width:150px;object-fit:contain;" loading="lazy"/>
         </div>
         <div class="font-bold text-gray-900 text-sm mb-1">encore.com.tr</div>
         <div class="text-xs text-gray-400 mb-4 leading-snug" data-i18n="pro.encore">Türkiye · Yazar Kassa</div>
@@ -945,7 +954,7 @@
       <!-- ASHK -->
       <div class="mk-card p-5 flex flex-col items-center text-center reveal hover:-translate-y-1 transition-all">
         <div style="height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;background:linear-gradient(180deg,#ffffff,#f8fafc);border-radius:16px;box-shadow:0 1px 2px rgba(10,20,40,0.05),0 6px 14px rgba(10,20,40,0.07);border:1px solid rgba(10,20,40,0.045);padding:6px;">
-          <img src="imeges/logo/ashktyr.png" alt="АШК" style="max-height:56px;max-width:130px;object-fit:contain;" loading="lazy"/>
+          <img src="imeges/logo/ashktyr.png" alt="АШК" style="max-height:60px;max-width:150px;object-fit:contain;" loading="lazy"/>
         </div>
         <div class="font-bold text-gray-900 text-sm mb-1">АШК</div>
         <div class="text-xs text-gray-400 mb-4 leading-snug" data-i18n="pro.ashk">Қазақстан · Серіктес</div>
@@ -955,7 +964,7 @@
       <!-- Nurbank -->
       <div class="mk-card p-5 flex flex-col items-center text-center reveal hover:-translate-y-1 transition-all">
         <div style="height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;background:linear-gradient(180deg,#ffffff,#f8fafc);border-radius:16px;box-shadow:0 1px 2px rgba(10,20,40,0.05),0 6px 14px rgba(10,20,40,0.07);border:1px solid rgba(10,20,40,0.045);padding:6px;">
-          <img src="imeges/logo/nurbank_logo.svg" alt="Nurbank" style="max-height:40px;max-width:130px;object-fit:contain;" loading="lazy"/>
+          <img src="imeges/logo/nurbank_logo.svg" alt="Nurbank" style="max-height:60px;max-width:150px;object-fit:contain;" loading="lazy"/>
         </div>
         <div class="font-bold text-gray-900 text-sm mb-1">Nurbank</div>
         <div class="text-xs text-gray-400 mb-4 leading-snug" data-i18n="pro.nurbank">Қазақстан · Банк</div>
@@ -965,7 +974,7 @@
       <!-- Evim KZ -->
       <div class="mk-card p-5 flex flex-col items-center text-center reveal hover:-translate-y-1 transition-all">
         <div style="height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;background:linear-gradient(180deg,#ffffff,#f8fafc);border-radius:16px;box-shadow:0 1px 2px rgba(10,20,40,0.05),0 6px 14px rgba(10,20,40,0.07);border:1px solid rgba(10,20,40,0.045);padding:6px;">
-          <img src="imeges/logo/evim_logo.svg" alt="Evim KZ" style="max-height:60px;max-width:130px;object-fit:contain;" loading="lazy"/>
+          <img src="imeges/logo/evim_logo.svg" alt="Evim KZ" style="max-height:60px;max-width:150px;object-fit:contain;" loading="lazy"/>
         </div>
         <div class="font-bold text-gray-900 text-sm mb-1">Evim KZ</div>
         <div class="text-xs text-gray-400 mb-4 leading-snug" data-i18n="pro.evim">Қазақстан · Жылжымайтын мүлік</div>
@@ -975,7 +984,7 @@
       <!-- Regardal -->
       <div class="mk-card p-5 flex flex-col items-center text-center reveal hover:-translate-y-1 transition-all">
         <div style="height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;background:linear-gradient(180deg,#ffffff,#f8fafc);border-radius:16px;box-shadow:0 1px 2px rgba(10,20,40,0.05),0 6px 14px rgba(10,20,40,0.07);border:1px solid rgba(10,20,40,0.045);padding:6px;">
-          <img src="imeges/logo/reg.jpg" alt="Regardal" style="max-height:64px;max-width:64px;object-fit:contain;border-radius:50%;" loading="lazy"/>
+          <img src="imeges/logo/reg.jpg" alt="Regardal" style="max-height:60px;max-width:150px;object-fit:contain;border-radius:50%;" loading="lazy"/>
         </div>
         <div class="font-bold text-gray-900 text-sm mb-1">Regardal</div>
         <div class="text-xs text-gray-400 mb-4 leading-snug" data-i18n="pro.regardal">Қазақстан · Қонақ үй</div>
@@ -985,7 +994,7 @@
       <!-- Ramstore Online -->
       <div class="mk-card p-5 flex flex-col items-center text-center reveal hover:-translate-y-1 transition-all">
         <div style="height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;background:linear-gradient(180deg,#ffffff,#f8fafc);border-radius:16px;box-shadow:0 1px 2px rgba(10,20,40,0.05),0 6px 14px rgba(10,20,40,0.07);border:1px solid rgba(10,20,40,0.045);padding:6px;">
-          <img src="imeges/RAMSORE  ONLINE/RAMON2.png" alt="Ramstore Online" style="max-height:80px;max-width:72px;object-fit:contain;border-radius:8px;" loading="lazy"/>
+          <img src="imeges/RAMSORE  ONLINE/RAMON2.png" alt="Ramstore Online" style="max-height:60px;max-width:150px;object-fit:contain;border-radius:8px;" loading="lazy"/>
         </div>
         <div class="font-bold text-gray-900 text-sm mb-1">Ramstore Online</div>
         <div class="text-xs text-gray-400 mb-4 leading-snug" data-i18n="pro.ramo">Қазақстан · E-Commerce</div>
@@ -995,7 +1004,7 @@
       <!-- Ramstore Social -->
       <div class="mk-card p-5 flex flex-col items-center text-center reveal hover:-translate-y-1 transition-all">
         <div style="height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;background:linear-gradient(180deg,#ffffff,#f8fafc);border-radius:16px;box-shadow:0 1px 2px rgba(10,20,40,0.05),0 6px 14px rgba(10,20,40,0.07);border:1px solid rgba(10,20,40,0.045);padding:6px;">
-          <img src="imeges/logo/ramstore_allin.png" alt="Ramstore ALL in" style="max-height:64px;max-width:140px;object-fit:contain;" loading="lazy"/>
+          <img src="imeges/logo/ramstore_allin.png" alt="Ramstore ALL in" style="max-height:60px;max-width:150px;object-fit:contain;" loading="lazy"/>
         </div>
         <div class="font-bold text-gray-900 text-sm mb-1">Ramstore Social</div>
         <div class="text-xs text-gray-400 mb-4 leading-snug" data-i18n="pro.ramf">Қазақстан · Ramstore</div>
@@ -1005,7 +1014,7 @@
       <!-- AYCOM -->
       <div class="mk-card p-5 flex flex-col items-center text-center reveal hover:-translate-y-1 transition-all">
         <div style="height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;background:linear-gradient(180deg,#ffffff,#f8fafc);border-radius:16px;box-shadow:0 1px 2px rgba(10,20,40,0.05),0 6px 14px rgba(10,20,40,0.07);border:1px solid rgba(10,20,40,0.045);padding:6px;">
-          <img src="logo_aycom2.png" alt="AYCOM" style="max-height:56px;max-width:140px;object-fit:contain;" loading="lazy"/>
+          <img src="logo_aycom2.png" alt="AYCOM" style="max-height:60px;max-width:150px;object-fit:contain;" loading="lazy"/>
         </div>
         <div class="font-bold text-gray-900 text-sm mb-1">AYCOM</div>
         <div class="text-xs text-gray-400 mb-4 leading-snug" data-i18n="pro.aycom">Қазақстан · IT шешімдері</div>
@@ -1015,7 +1024,7 @@
       <!-- Jaqyn -->
       <div class="mk-card p-5 flex flex-col items-center text-center reveal hover:-translate-y-1 transition-all">
         <div style="height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;background:linear-gradient(180deg,#ffffff,#f8fafc);border-radius:16px;box-shadow:0 1px 2px rgba(10,20,40,0.05),0 6px 14px rgba(10,20,40,0.07);border:1px solid rgba(10,20,40,0.045);padding:6px;">
-          <img src="imeges/logo/jaqyn_logo.svg" alt="Jaqyn" style="max-height:60px;max-width:140px;object-fit:contain;" loading="lazy"/>
+          <img src="imeges/logo/jaqyn_logo.svg" alt="Jaqyn" style="max-height:60px;max-width:150px;object-fit:contain;" loading="lazy"/>
         </div>
         <div class="font-bold text-gray-900 text-sm mb-1">Jaqyn</div>
         <div class="text-xs text-gray-400 mb-4 leading-snug" data-i18n="pro.jaqyn">Қазақстан · Дүкен желісі</div>
@@ -1025,7 +1034,7 @@
       <!-- Алатау -->
       <div class="mk-card p-5 flex flex-col items-center text-center reveal hover:-translate-y-1 transition-all">
         <div style="height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;background:linear-gradient(180deg,#ffffff,#f8fafc);border-radius:16px;box-shadow:0 1px 2px rgba(10,20,40,0.05),0 6px 14px rgba(10,20,40,0.07);border:1px solid rgba(10,20,40,0.045);padding:6px;">
-          <img src="imeges/logo/alatau_logo.svg" alt="Алатау" style="max-height:60px;max-width:60px;object-fit:contain;" loading="lazy"/>
+          <img src="imeges/logo/alatau_logo.svg" alt="Алатау" style="max-height:60px;max-width:150px;object-fit:contain;" loading="lazy"/>
         </div>
         <div class="font-bold text-gray-900 text-sm mb-1">Алатау Оптомаркет</div>
         <div class="text-xs text-gray-400 mb-4 leading-snug" data-i18n="pro.alatau">Қазақстан · Оптомаркет</div>
@@ -1035,7 +1044,7 @@
       <!-- NCR -->
       <div class="mk-card p-5 flex flex-col items-center text-center reveal hover:-translate-y-1 transition-all">
         <div style="height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;background:linear-gradient(180deg,#ffffff,#f8fafc);border-radius:16px;box-shadow:0 1px 2px rgba(10,20,40,0.05),0 6px 14px rgba(10,20,40,0.07);border:1px solid rgba(10,20,40,0.045);padding:6px;">
-          <img src="imeges/logo/ncr.png" alt="NCR" style="max-height:64px;max-width:64px;object-fit:contain;border-radius:10px;" loading="lazy"/>
+          <img src="imeges/logo/ncr.png" alt="NCR" style="max-height:60px;max-width:150px;object-fit:contain;border-radius:10px;" loading="lazy"/>
         </div>
         <div class="font-bold text-gray-900 text-sm mb-1">NCR</div>
         <div class="text-xs text-gray-400 mb-4 leading-snug" data-i18n="pro.ncr">Қазақстан · POS Жүйесі</div>
@@ -1045,7 +1054,7 @@
       <!-- Asia Auto Group -->
       <div class="mk-card p-5 flex flex-col items-center text-center reveal hover:-translate-y-1 transition-all">
         <div style="height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;background:linear-gradient(180deg,#ffffff,#f8fafc);border-radius:16px;box-shadow:0 1px 2px rgba(10,20,40,0.05),0 6px 14px rgba(10,20,40,0.07);border:1px solid rgba(10,20,40,0.045);padding:6px;">
-          <img src="imeges/logo/asu.jpg" alt="Asia Auto Group" style="max-height:64px;max-width:64px;object-fit:contain;border-radius:10px;" loading="lazy"/>
+          <img src="imeges/logo/asu.jpg" alt="Asia Auto Group" style="max-height:60px;max-width:150px;object-fit:contain;border-radius:10px;" loading="lazy"/>
         </div>
         <div class="font-bold text-gray-900 text-sm mb-1">Asia Auto Group</div>
         <div class="text-xs text-gray-400 mb-4 leading-snug" data-i18n="pro.asu">Қазақстан · Ауыр техника</div>
@@ -1055,7 +1064,7 @@
       <!-- Anadolu Group -->
       <div class="mk-card p-5 flex flex-col items-center text-center reveal hover:-translate-y-1 transition-all">
         <div style="height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;background:linear-gradient(180deg,#ffffff,#f8fafc);border-radius:16px;box-shadow:0 1px 2px rgba(10,20,40,0.05),0 6px 14px rgba(10,20,40,0.07);border:1px solid rgba(10,20,40,0.045);padding:6px;">
-          <img src="imeges/logo/ag.png" alt="Anadolu Group" style="max-height:60px;max-width:160px;object-fit:contain;" loading="lazy"/>
+          <img src="imeges/logo/ag.png" alt="Anadolu Group" style="max-height:60px;max-width:150px;object-fit:contain;" loading="lazy"/>
         </div>
         <div class="font-bold text-gray-900 text-sm mb-1">Anadolu Group</div>
         <div class="text-xs text-gray-400 mb-4 leading-snug" data-i18n="pro.ag">Türkiye · Holding</div>
@@ -1065,7 +1074,7 @@
       <!-- Akinsoft -->
       <div class="mk-card p-5 flex flex-col items-center text-center reveal hover:-translate-y-1 transition-all">
         <div style="height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;background:linear-gradient(180deg,#ffffff,#f8fafc);border-radius:16px;box-shadow:0 1px 2px rgba(10,20,40,0.05),0 6px 14px rgba(10,20,40,0.07);border:1px solid rgba(10,20,40,0.045);padding:6px;">
-          <img src="imeges/logo/as.png" alt="Akinsoft" style="max-height:60px;max-width:160px;object-fit:contain;" loading="lazy"/>
+          <img src="imeges/logo/as.png" alt="Akinsoft" style="max-height:60px;max-width:150px;object-fit:contain;" loading="lazy"/>
         </div>
         <div class="font-bold text-gray-900 text-sm mb-1">Akinsoft</div>
         <div class="text-xs text-gray-400 mb-4 leading-snug" data-i18n="pro.akinsoft">Türkiye · ERP &amp; Yazılım</div>
@@ -1075,7 +1084,7 @@
       <!-- Koç Holding -->
       <div class="mk-card p-5 flex flex-col items-center text-center reveal hover:-translate-y-1 transition-all">
         <div style="height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;background:linear-gradient(180deg,#ffffff,#f8fafc);border-radius:16px;box-shadow:0 1px 2px rgba(10,20,40,0.05),0 6px 14px rgba(10,20,40,0.07);border:1px solid rgba(10,20,40,0.045);padding:6px;">
-          <img src="imeges/logo/koc.png" alt="Koç Holding" style="max-height:56px;max-width:160px;object-fit:contain;" loading="lazy"/>
+          <img src="imeges/logo/koc.png" alt="Koç Holding" style="max-height:60px;max-width:150px;object-fit:contain;" loading="lazy"/>
         </div>
         <div class="font-bold text-gray-900 text-sm mb-1">Koç Holding</div>
         <div class="text-xs text-gray-400 mb-4 leading-snug" data-i18n="pro.koc">Türkiye · Holding</div>
@@ -1085,7 +1094,7 @@
       <!-- Hitachi -->
       <div class="mk-card p-5 flex flex-col items-center text-center reveal hover:-translate-y-1 transition-all">
         <div style="height:72px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;background:linear-gradient(180deg,#ffffff,#f8fafc);border-radius:16px;box-shadow:0 1px 2px rgba(10,20,40,0.05),0 6px 14px rgba(10,20,40,0.07);border:1px solid rgba(10,20,40,0.045);padding:6px;">
-          <img src="imeges/logo/hitach.png" alt="Hitachi" style="max-height:60px;max-width:160px;object-fit:contain;" loading="lazy"/>
+          <img src="imeges/logo/hitach.png" alt="Hitachi" style="max-height:60px;max-width:150px;object-fit:contain;" loading="lazy"/>
         </div>
         <div class="font-bold text-gray-900 text-sm mb-1">Hitachi</div>
         <div class="text-xs text-gray-400 mb-4 leading-snug" data-i18n="pro.hitachi">Global · Technology &amp; Innovation</div>
