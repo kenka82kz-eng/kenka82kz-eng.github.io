@@ -566,7 +566,7 @@
       </div>
       <div class="gl-ctas">
         <a href="#iletisim" class="gl-btn-blue" data-i18n="hero.cta1">Серіктестік</a>
-        <a href="https://samganiits.kz" target="_blank" rel="noopener" class="gl-btn-outline">SAMGA-NIITS →</a>
+        <a href="#magaza" class="gl-btn-outline" data-i18n="hero.cta2">Қызмет пакеттері →</a>
       </div>
     </div>
     <div>
@@ -2159,6 +2159,29 @@
   </div>
 </section>
 
+<!-- MAĞAZA / HİZMET PAKETLERİ -->
+<section id="magaza" class="py-20">
+  <div class="max-w-5xl mx-auto px-6">
+    <div class="text-center mb-14 reveal">
+      <span class="mk-eyebrow" data-i18n="shop.eyebrow">Қызмет пакеттері</span>
+      <h2 class="font-manrope font-black text-4xl text-gray-900 mt-4 mb-3" data-i18n="shop.h2">Дайын шешім таңдаңыз</h2>
+      <p class="text-gray-500 max-w-md mx-auto" data-i18n="shop.sub">Жобаңыздың көлеміне сай пакетті таңдаңыз немесе жеке сұраныс қалдырыңыз</p>
+    </div>
+    <div class="grid grid-cols-1" id="shopGrid">
+      <div class="mk-card p-7 reveal" style="text-align:center;max-width:560px;margin:0 auto;">
+        <div style="width:52px;height:52px;background:#f0fdfa;border-radius:14px;display:flex;align-items:center;justify-content:center;color:#0f766e;margin:0 auto 18px;">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/></svg>
+        </div>
+        <p class="text-gray-500 text-sm leading-relaxed mb-5" data-i18n="shop.soon">Пакеттер тізімі дайындалуда. Қазіргі уақытта тікелей хабарласыңыз — толық ақпарат пен бағаны WhatsApp арқылы жібереміз.</p>
+        <button class="mk-wa-btn" style="margin:0 auto;" onclick="waOpen(T[document.documentElement.getAttribute('data-lang')||'kk']['shop.wa']||'Сәлем!')">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          <span data-i18n="shop.cta">Сұраныс қалдыру</span>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- CTA STRIP 6 -->
 <div class="mk-cta-strip">
   <div class="mk-cta-inner">
@@ -2231,7 +2254,7 @@ const T = {
     'hero.caption':'Тәжірибе. Нәтиже. Сенім. Сапа. Жылдамдық','hero.coo':'✓ КОО',
     'hero.tag':'Орта Азияның бөлшек сауда · HoReCa · қойма · логистика · электронды сауда экосистемасын салушы',
     'hero.desc':'16+ жыл бойы Түркия мен Орта Азияда мыңдаған дүкенді, қоймаларды және HoReCa тізбектерін басқарған операциялық сарапшы.',
-    'hero.cta1':'Серіктестік',
+    'hero.cta1':'Серіктестік','hero.cta2':'Қызмет пакеттері →',
     's.yr':'жыл тәжірибе','s.kpi':'KPI өсімі','s.ct':'ел','s.st':'дүкен',
     'n1':'Ramstore e-commerce KPI өсімі','n2':'Қазақстан сату арнасы','n3':'жыл Ecober Орта Азияда','n4':'Migros дүкені (орнатылған желі)','n5':'ҚЗ нарығына кіру мерзімі','n5.val':'3–6ай',
     'exp.eyebrow':'Тәжірибе салалары','exp.h2':'Қандай жүйелер орнаттым?','exp.sub':'Түркиядан Орта Азия нарығына тасымалданған операциялық тәжірибе',
@@ -2292,7 +2315,7 @@ const T = {
     'cta3.eye':'ЖОБАНЫ БАСТАЙЫҚ','cta3.head':'Сіздің жобаңызды бірге жүзеге асырайық','cta3.btn':'Жоба туралы сөйлесу','cta3.wa':'Сәлем! Жаңа жоба туралы сөйлескім келеді.',
     'cta4.eye':'ЫНТЫМАҚТАСТЫҚ','cta4.head':'Бірге нәтижеге жетейік — байланысыңыз','cta4.btn':'Кеңес алу','cta4.wa':'Сәлем! Ынтымақтастық туралы кеңесіңізді алғым келеді.',
     'cta5.eye':'ЖАҢА НАРЫҚҚА КІР','cta5.head':'Нарыққа кіру мүмкіндіктерін бірге зерттейік','cta5.btn':'Кездесуге жазылу','cta5.wa':'Сәлем! Нарыққа кіру мүмкіндіктерін талқыласам деп едім.',
-    'cta6.eye':'ЖЕТЕКШІ КОО','cta6.head':'Meshitkhan Kyenchilyeg-пен кездесуге жазылыңыз','cta6.btn':'Кездесуге жазылу','cta6.wa':'Сәлем! Кездесуге жазылғым келеді.',
+    'cta6.eye':'ЖЕТЕКШІ КОО','cta6.head':'Meshitkhan Kyenchilyeg-пен кездесуге жазылыңыз','cta6.btn':'Кездесуге жазылу','cta6.wa':'Сәлем! Кездесуге жазылғым келеді.','shop.eyebrow':'Қызмет пакеттері','shop.h2':'Дайын шешім таңдаңыз','shop.sub':'Жобаңыздың көлеміне сай пакетті таңдаңыз немесе жеке сұраныс қалдырыңыз','shop.soon':'Пакеттер тізімі дайындалуда. Қазіргі уақытта тікелей хабарласыңыз — толық ақпарат пен бағаны WhatsApp арқылы жібереміз.','shop.cta':'Сұраныс қалдыру','shop.wa':'Сәлеметсіз бе, қызмет пакеттері туралы ақпарат алғым келеді.',
     'gal.select.tip':'📍 Кластерлерді таңдаңыз','gal.select.inst':'Осы компанияда жұмыс жасаған жерлерді белгілеңіз. Кейін өзгертуге болады (⚙️).','gal.proceed':'Жалғастыру →','gal.mem.title':'📸 Жұмыс естеліктері','gal.upload':'Фото немесе видео жүктеу','gal.cluster.lbl':'КЛАСТЕР','gal.cat.lbl':'КАТЕГОРИЯ','gal.work.btn':'📸 Жұмыс уақытында',
     'wa.tip':'WhatsApp арқылы жазыңыз',
     'foot.copy':'© 2025 · COO · Retail · HoReCa · WMS · Logistics · E-commerce · IT сарапшысы · Алматы, Қазақстан','foot.brands':'Migros · Şok Market · Ecober · Ramstore · SAMGA-NIITS',
@@ -2303,7 +2326,7 @@ const T = {
     'hero.caption':'Опыт. Результат. Доверие. Качество. Скорость','hero.coo':'✓ COO',
     'hero.tag':'Создатель экосистемы розничной торговли · HoReCa · склад · логистика · электронная коммерция в Центральной Азии',
     'hero.desc':'16+ лет управления тысячами магазинов, складов и HoReCa-цепочек в Турции и Центральной Азии.',
-    'hero.cta1':'Партнёрство',
+    'hero.cta1':'Партнёрство','hero.cta2':'Пакеты услуг →',
     's.yr':'лет опыта','s.kpi':'рост KPI','s.ct':'стран','s.st':'магазинов',
     'n1':'Рост KPI e-commerce Ramstore','n2':'Канал продаж в Казахстане','n3':'лет Ecober в Центральной Азии','n4':'Магазинов Migros (созданная сеть)','n5':'Срок выхода на рынок КЗ','n5.val':'3–6мес',
     'exp.eyebrow':'Области экспертизы','exp.h2':'Какие системы я построил?','exp.sub':'Операционная экспертиза, перенесённая с турецких гигантов на рынок Центральной Азии',
@@ -2364,7 +2387,7 @@ const T = {
     'cta3.eye':'НАЧНЁМ ПРОЕКТ','cta3.head':'Давайте вместе реализуем ваш проект','cta3.btn':'Обсудить проект','cta3.wa':'Здравствуйте! Хочу обсудить новый проект.',
     'cta4.eye':'СОТРУДНИЧЕСТВО','cta4.head':'Давайте вместе достигнем результата — свяжитесь с нами','cta4.btn':'Получить совет','cta4.wa':'Здравствуйте! Хочу получить совет по сотрудничеству.',
     'cta5.eye':'НОВЫЙ РЫНОК','cta5.head':'Давайте вместе исследуем возможности выхода на рынок','cta5.btn':'Записаться на встречу','cta5.wa':'Здравствуйте! Хочу обсудить возможности выхода на рынок.',
-    'cta6.eye':'ВЕДУЩИЙ COO','cta6.head':'Запишитесь на встречу с Meshitkhan Kyenchilyeg','cta6.btn':'Записаться на встречу','cta6.wa':'Здравствуйте! Хочу записаться на встречу.',
+    'cta6.eye':'ВЕДУЩИЙ COO','cta6.head':'Запишитесь на встречу с Meshitkhan Kyenchilyeg','cta6.btn':'Записаться на встречу','cta6.wa':'Здравствуйте! Хочу записаться на встречу.','shop.eyebrow':'Пакеты услуг','shop.h2':'Выберите готовое решение','shop.sub':'Подберите пакет под масштаб вашего проекта или оставьте персональный запрос','shop.soon':'Список пакетов и цен готовится. Напишите напрямую — пришлём подробности и стоимость в WhatsApp.','shop.cta':'Оставить запрос','shop.wa':'Здравствуйте, хочу получить информацию о пакетах услуг.',
     'gal.select.tip':'📍 Выберите кластеры','gal.select.inst':'Отметьте места, где вы работали в этой компании. Можно изменить позже (⚙️).','gal.proceed':'Продолжить →','gal.mem.title':'📸 Рабочие воспоминания','gal.upload':'Загрузить фото или видео','gal.cluster.lbl':'КЛАСТЕР','gal.cat.lbl':'КАТЕГОРИЯ','gal.work.btn':'📸 На работе',
     'wa.tip':'Написать в WhatsApp',
     'foot.copy':'© 2025 · COO · Retail · HoReCa · WMS · Logistics · E-commerce · IT эксперт · Алматы, Казахстан','foot.brands':'Migros · Şok Market · Ecober · Ramstore · SAMGA-NIITS',
@@ -2375,7 +2398,7 @@ const T = {
     'hero.caption':'Experience. Results. Trust. Quality. Speed','hero.coo':'✓ COO',
     'hero.tag':'Builder of Central Asia\'s Retail · HoReCa · Warehouse · Logistics · E-Commerce Ecosystem',
     'hero.desc':'16+ years managing thousands of stores, warehouses and HoReCa chains across Turkey and Central Asia.',
-    'hero.cta1':'Partnership',
+    'hero.cta1':'Partnership','hero.cta2':'Service Packages →',
     's.yr':'years exp.','s.kpi':'KPI growth','s.ct':'countries','s.st':'stores',
     'n1':'Ramstore e-commerce KPI growth','n2':'Kazakhstan sales channel','n3':'Years Ecober in Central Asia','n4':'Migros stores (network built)','n5':'KZ market entry timeline','n5.val':'3–6mo',
     'exp.eyebrow':'Areas of Expertise','exp.h2':'What systems did I build?','exp.sub':'Operational expertise transferred from Turkey\'s giants to the Central Asian market',
@@ -2436,7 +2459,7 @@ const T = {
     'cta3.eye':'START A PROJECT','cta3.head':'Let\'s realize your project together','cta3.btn':'Discuss Project','cta3.wa':'Hello! I\'d like to discuss a new project.',
     'cta4.eye':'PARTNERSHIP','cta4.head':'Let\'s achieve results together — get in touch','cta4.btn':'Get Advice','cta4.wa':'Hello! I\'d like to get your advice on partnership.',
     'cta5.eye':'NEW MARKET','cta5.head':'Let\'s explore market entry opportunities together','cta5.btn':'Book a Meeting','cta5.wa':'Hello! I\'d like to discuss market entry opportunities.',
-    'cta6.eye':'LEADING COO','cta6.head':'Book a meeting with Meshitkhan Kyenchilyeg','cta6.btn':'Book a Meeting','cta6.wa':'Hello! I\'d like to book a meeting.',
+    'cta6.eye':'LEADING COO','cta6.head':'Book a meeting with Meshitkhan Kyenchilyeg','cta6.btn':'Book a Meeting','cta6.wa':'Hello! I\'d like to book a meeting.','shop.eyebrow':'Service Packages','shop.h2':'Choose a Ready-Made Solution','shop.sub':'Pick a package that fits your project scale, or send a custom request','shop.soon':'The package list and pricing are being finalized. Message us directly — we\'ll send full details and pricing on WhatsApp.','shop.cta':'Send a Request','shop.wa':'Hello, I would like information about the service packages.',
     'gal.select.tip':'📍 Select clusters','gal.select.inst':'Mark the places where you worked at this company. Can be changed later (⚙️).','gal.proceed':'Continue →','gal.mem.title':'📸 Work memories','gal.upload':'Upload photo or video','gal.cluster.lbl':'CLUSTER','gal.cat.lbl':'CATEGORY','gal.work.btn':'📸 At work',
     'wa.tip':'Write via WhatsApp',
     'foot.copy':'© 2025 · COO · Retail · HoReCa · WMS · Logistics · E-commerce · IT Expert · Almaty, Kazakhstan','foot.brands':'Migros · Şok Market · Ecober · Ramstore · SAMGA-NIITS',
@@ -2447,7 +2470,7 @@ const T = {
     'hero.caption':'Deneyim. Sonuç. Güven. Kalite. Hız','hero.coo':'✓ COO',
     'hero.tag':'Orta Asya Perakende · HoReCa · Depo Yönetimi · Lojistik · E-Ticaret Ekosisteminin Kurucusu',
     'hero.desc':'Türkiye ve Orta Asya\'da 16+ yıl boyunca binlerce mağaza, depo ve HoReCa zincirini yönettim.',
-    'hero.cta1':'Ortaklık',
+    'hero.cta1':'Ortaklık','hero.cta2':'Hizmet Paketleri →',
     's.yr':'yıl deneyim','s.kpi':'KPI artışı','s.ct':'ülke','s.st':'mağaza',
     'n1':'Ramstore e-ticaret KPI büyümesi','n2':'Kazakistan satış kanalı','n3':'Yıl Ecober Orta Asya\'da','n4':'Migros mağazası (kurulan ağ)','n5':'KZ pazara giriş süresi','n5.val':'3–6ay',
     'exp.eyebrow':'Uzmanlık Alanları','exp.h2':'Hangi sistemleri kurdum?','exp.sub':'Türkiye\'nin devlerinden Orta Asya pazarına taşınan operasyonel uzmanlık',
@@ -2508,7 +2531,7 @@ const T = {
     'cta3.eye':'PROJE BAŞLATALIM','cta3.head':'Projenizi birlikte hayata geçirelim','cta3.btn':'Projeyi Görüş','cta3.wa':'Merhaba! Yeni bir proje hakkında görüşmek istiyorum.',
     'cta4.eye':'İŞBİRLİĞİ','cta4.head':'Birlikte sonuç elde edelim — bize ulaşın','cta4.btn':'Danışma Al','cta4.wa':'Merhaba! İşbirliği hakkında danışmak istiyorum.',
     'cta5.eye':'YENİ PAZAR','cta5.head':'Pazar giriş fırsatlarını birlikte keşfedelim','cta5.btn':'Toplantı Ayarla','cta5.wa':'Merhaba! Pazar giriş fırsatlarını görüşmek istiyorum.',
-    'cta6.eye':'ÖNDE GELEN COO','cta6.head':'Meshitkhan Kyenchilyeg ile toplantı ayarlayın','cta6.btn':'Toplantı Ayarla','cta6.wa':'Merhaba! Toplantı ayarlamak istiyorum.',
+    'cta6.eye':'ÖNDE GELEN COO','cta6.head':'Meshitkhan Kyenchilyeg ile toplantı ayarlayın','cta6.btn':'Toplantı Ayarla','cta6.wa':'Merhaba! Toplantı ayarlamak istiyorum.','shop.eyebrow':'Hizmet Paketleri','shop.h2':'Hazır Bir Çözüm Seçin','shop.sub':'Projenizin ölçeğine uygun paketi seçin veya özel talep bırakın','shop.soon':'Paket listesi ve fiyatlar hazırlanıyor. Doğrudan yazın — detayları ve fiyatı WhatsApp\'tan iletelim.','shop.cta':'Talep Gönder','shop.wa':'Merhaba, hizmet paketleri hakkında bilgi almak istiyorum.',
     'gal.select.tip':'📍 Kümeleri seçin','gal.select.inst':'Bu şirkette çalıştığınız yerleri işaretleyin. Sonradan değiştirilebilir (⚙️).','gal.proceed':'Devam →','gal.mem.title':'📸 Çalışma anıları','gal.upload':'Fotoğraf veya video yükle','gal.cluster.lbl':'KÜME','gal.cat.lbl':'KATEGORİ','gal.work.btn':'📸 İş anıları',
     'wa.tip':'WhatsApp\'tan yazın',
     'foot.copy':'© 2025 · COO · Retail · HoReCa · WMS · Logistics · E-commerce · IT Uzman · Almatı, Kazakistan','foot.brands':'Migros · Şok Market · Ecober · Ramstore · SAMGA-NIITS',
@@ -2519,7 +2542,7 @@ const T = {
     'hero.caption':'经验 · 成果 · 信任 · 质量 · 速度','hero.coo':'✓ COO',
     'hero.tag':'中亚零售 · HoReCa · 仓储管理 · 物流 · 电子商务生态系统建设者',
     'hero.desc':'16年以上管理土耳其和中亚数千家门店、仓库及餐饮供应链的运营专家。',
-    'hero.cta1':'合作',
+    'hero.cta1':'合作','hero.cta2':'服务套餐 →',
     's.yr':'年经验','s.kpi':'KPI增长','s.ct':'个国家','s.st':'家门店',
     'n1':'Ramstore电商KPI增长','n2':'哈萨克斯坦销售渠道','n3':'年Ecober在中亚','n4':'家Migros门店（建立网络）','n5':'哈萨克斯坦市场进入周期','n5.val':'3–6月',
     'exp.eyebrow':'专业领域','exp.h2':'我建立了哪些系统？','exp.sub':'从土耳其巨头迁移至中亚市场的运营专业知识',
@@ -2580,7 +2603,7 @@ const T = {
     'cta3.eye':'启动项目','cta3.head':'让我们共同实现您的项目','cta3.btn':'讨论项目','cta3.wa':'您好！我想讨论一个新项目。',
     'cta4.eye':'合作伙伴关系','cta4.head':'让我们共同取得成果——请联系我们','cta4.btn':'获取建议','cta4.wa':'您好！我想获取合作方面的建议。',
     'cta5.eye':'新市场','cta5.head':'让我们共同探索市场准入机会','cta5.btn':'预约会面','cta5.wa':'您好！我想讨论市场准入机会。',
-    'cta6.eye':'首席运营官','cta6.head':'预约与 Meshitkhan Kyenchilyeg 的会面','cta6.btn':'预约会面','cta6.wa':'您好！我想预约一次会面。',
+    'cta6.eye':'首席运营官','cta6.head':'预约与 Meshitkhan Kyenchilyeg 的会面','cta6.btn':'预约会面','cta6.wa':'您好！我想预约一次会面。','shop.eyebrow':'服务套餐','shop.h2':'选择现成的解决方案','shop.sub':'根据您的项目规模选择套餐，或直接发送定制需求','shop.soon':'套餐列表和价格正在准备中。请直接联系我们，我们会通过WhatsApp发送详细信息和报价。','shop.cta':'发送需求','shop.wa':'您好，我想了解服务套餐的信息。',
     'gal.select.tip':'📍 选择类别','gal.select.inst':'标记您在该公司工作的地点。之后可以更改 (⚙️)。','gal.proceed':'继续 →','gal.mem.title':'📸 工作记忆','gal.upload':'上传照片或视频','gal.cluster.lbl':'类别','gal.cat.lbl':'分类','gal.work.btn':'📸 工作中',
     'wa.tip':'通过WhatsApp联系',
     'foot.copy':'© 2025 · COO · Retail · HoReCa · WMS · Logistics · E-commerce · IT 专家 · 阿拉木图，哈萨克斯坦','foot.brands':'Migros · Şok Market · Ecober · Ramstore · SAMGA-NIITS',
@@ -2591,7 +2614,7 @@ const T = {
     'hero.caption':'Туршлага · Үр дүн · Итгэл · Чанар · Хурд','hero.coo':'✓ COO',
     'hero.tag':'Төв Азийн жижиглэн · HoReCa · агуулах · логистик · э-коммерцийн экосистемийн байгуулагч',
     'hero.desc':'Турк болон Төв Азид 16+ жилийн туршид мянга мянган дэлгүүр, агуулах, HoReCa сүлжээг удирдсан.',
-    'hero.cta1':'Түншлэл',
+    'hero.cta1':'Түншлэл','hero.cta2':'Үйлчилгээний багцууд →',
     's.yr':'жилийн туршлага','s.kpi':'KPI өсөлт','s.ct':'улс','s.st':'дэлгүүр',
     'n1':'Ramstore e-commerce KPI өсөлт','n2':'Казахстан борлуулалтын суваг','n3':'жил Ecober Төв Азид','n4':'Migros дэлгүүр (байгуулсан сүлжээ)','n5':'ҚЗ зах зээлд нэвтрэх хугацаа','n5.val':'3–6сар',
     'exp.eyebrow':'Мэргэжлийн чиглэлүүд','exp.h2':'Ямар системийг байгуулсан бэ?','exp.sub':'Туркийн аварга компаниудаас Төв Азийн зах зээлд шилжүүлсэн операцийн мэргэжил',
@@ -2652,7 +2675,7 @@ const T = {
     'cta3.eye':'ТӨСӨЛ ЭХЛЭЕ','cta3.head':'Таны төслийг хамт хэрэгжүүлье','cta3.btn':'Төсөл хэлэлцэх','cta3.wa':'Сайн байна уу! Шинэ төслийн талаар ярилцмаар байна.',
     'cta4.eye':'ХАМТЫН АЖИЛЛАГАА','cta4.head':'Хамт үр дүнд хүрье — холбоо барьж','cta4.btn':'Зөвлөгөө авах','cta4.wa':'Сайн байна уу! Хамтын ажиллагааны талаар зөвлөгөө авмаар байна.',
     'cta5.eye':'ШИНЭ ЗАХ ЗЭЭЛ','cta5.head':'Зах зээлд орох боломжийг хамт судалцгаая','cta5.btn':'Уулзалт захиалах','cta5.wa':'Сайн байна уу! Зах зээлд орох боломжийг хэлэлцмээр байна.',
-    'cta6.eye':'ТЭРГҮҮЛЭХ COO','cta6.head':'Meshitkhan Kyenchilyeg-тэй уулзах цаг захиалаарай','cta6.btn':'Уулзалт захиалах','cta6.wa':'Сайн байна уу! Уулзалт захиалмаар байна.',
+    'cta6.eye':'ТЭРГҮҮЛЭХ COO','cta6.head':'Meshitkhan Kyenchilyeg-тэй уулзах цаг захиалаарай','cta6.btn':'Уулзалт захиалах','cta6.wa':'Сайн байна уу! Уулзалт захиалмаар байна.','shop.eyebrow':'Үйлчилгээний багцууд','shop.h2':'Бэлэн шийдэл сонгоно уу','shop.sub':'Төслийн хэмжээнд тохирсон багцыг сонгох эсвэл хувийн хүсэлт илгээнэ үү','shop.soon':'Багцын жагсаалт болон үнийг бэлтгэж байна. Шууд бичнэ үү — дэлгэрэнгүй мэдээлэл, үнийг WhatsApp-аар илгээнэ.','shop.cta':'Хүсэлт илгээх','shop.wa':'Сайн байна уу, үйлчилгээний багцын талаар мэдээлэл авахыг хүсч байна.',
     'gal.select.tip':'📍 Кластер сонгох','gal.select.inst':'Энэ компанид ажилласан газраа тэмдэглэнэ үү. Дараа өөрчлөх боломжтой (⚙️).','gal.proceed':'Үргэлжлүүлэх →','gal.mem.title':'📸 Ажлын дурсамжууд','gal.upload':'Зураг эсвэл видео оруулах','gal.cluster.lbl':'КЛАСТЕР','gal.cat.lbl':'АНГИЛАЛ','gal.work.btn':'📸 Ажлын үед',
     'wa.tip':'WhatsApp-аар бичих',
     'foot.copy':'© 2025 · COO · Retail · HoReCa · WMS · Logistics · E-commerce · IT мэргэжилтэн · Алматы, Казахстан','foot.brands':'Migros · Şok Market · Ecober · Ramstore · SAMGA-NIITS',
